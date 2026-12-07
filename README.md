@@ -1,5 +1,5 @@
 # Alzheimer Classification Model
-Senior Capstone Project for DSC 599
+# Senior Capstone Project for DSC 599
 
 Creating a machine learning model that can binary classify between Demented and Non Demented MRI scans. Also, using CAM (Class Activation Mapping), generate a heatmap to display regions with the highest activation and strongest influence on the model.
 
